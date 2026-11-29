@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:53:42Z",
+  "generated_at": "2026-11-29T09:56:02Z",
   "source_errors": {
     "cen": null,
     "dga": null,
@@ -7,7 +7,7 @@
   },
   "lakes": {
     "Rapel": {
-      "cota": 104.5,
+      "cota": 104.4,
       "wind_speed": null,
       "wind_dir": null
     },
@@ -17,12 +17,12 @@
       "wind_dir": null
     },
     "Colbún": {
-      "cota": 436.8,
+      "cota": 436.7,
       "wind_speed": null,
       "wind_dir": null
     },
     "Villarrica": {
-      "cota": 3.171,
+      "cota": 3.176,
       "wind_speed": null,
       "wind_dir": null
     },
