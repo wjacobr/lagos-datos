@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:43:49Z",
+  "generated_at": "2026-12-02T12:55:34Z",
   "source_errors": {
     "cen": null,
     "dga": null,
@@ -7,49 +7,49 @@
   },
   "lakes": {
     "Rapel": {
-      "cota": 104.4,
-      "wind_speed": 3.0,
-      "wind_dir": 308
+      "cota": 104.5,
+      "wind_speed": 5.6,
+      "wind_dir": 184
     },
     "Vichuquén": {
       "cota": null,
-      "wind_speed": 8.1,
-      "wind_dir": 274
+      "wind_speed": 1.7,
+      "wind_dir": 212
     },
     "Colbún": {
-      "cota": 436.7,
-      "wind_speed": 7.7,
-      "wind_dir": 271
+      "cota": 436.6,
+      "wind_speed": 5.4,
+      "wind_dir": 266
     },
     "Villarrica": {
-      "cota": 3.121,
-      "wind_speed": 8.1,
-      "wind_dir": 242
+      "cota": 3.101,
+      "wind_speed": 28.1,
+      "wind_dir": 102
     },
     "Caburgua": {
       "cota": 0.0,
-      "wind_speed": 7.0,
-      "wind_dir": 241
+      "wind_speed": 11.0,
+      "wind_dir": 131
     },
     "Calafquén": {
       "cota": 0.0,
-      "wind_speed": 9.7,
-      "wind_dir": 225
+      "wind_speed": 7.6,
+      "wind_dir": 232
     },
     "Panguipulli": {
       "cota": null,
-      "wind_speed": 10.7,
-      "wind_dir": 243
+      "wind_speed": 10.9,
+      "wind_dir": 119
     },
     "Riñihue": {
       "cota": 0.0,
-      "wind_speed": 17.6,
-      "wind_dir": 214
+      "wind_speed": 6.0,
+      "wind_dir": 106
     },
     "Ranco": {
       "cota": 0.0,
-      "wind_speed": 20.3,
-      "wind_dir": 210
+      "wind_speed": 7.6,
+      "wind_dir": 183
     }
   }
 }
