@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:10:25Z",
+  "generated_at": "2026-12-30T06:59:43Z",
   "source_errors": {
     "cen": null,
     "dga": "Error handling service request : Could not find a service with the name 'DGA/MapServer/ALERTAS' in the configured clusters. Service may be stopped or ArcGIS Server may not be running.",
@@ -8,48 +8,48 @@
   "lakes": {
     "Rapel": {
       "cota": 104.5,
-      "wind_speed": 14.9,
-      "wind_dir": 225
+      "wind_speed": 8.3,
+      "wind_dir": 193
     },
     "Vichuquén": {
       "cota": null,
-      "wind_speed": 13.3,
-      "wind_dir": 218
+      "wind_speed": 11.1,
+      "wind_dir": 171
     },
     "Colbún": {
-      "cota": 436.0,
-      "wind_speed": 11.5,
-      "wind_dir": 197
+      "cota": 435.9,
+      "wind_speed": 11.9,
+      "wind_dir": 212
     },
     "Villarrica": {
-      "cota": 3.024,
-      "wind_speed": 15.1,
-      "wind_dir": 230
+      "cota": 3.01,
+      "wind_speed": 2.8,
+      "wind_dir": 191
     },
     "Caburgua": {
       "cota": null,
-      "wind_speed": 7.8,
-      "wind_dir": 278
+      "wind_speed": 2.0,
+      "wind_dir": 95
     },
     "Calafquén": {
       "cota": null,
-      "wind_speed": 14.5,
-      "wind_dir": 222
+      "wind_speed": 6.5,
+      "wind_dir": 219
     },
     "Panguipulli": {
       "cota": null,
-      "wind_speed": 15.8,
-      "wind_dir": 217
+      "wind_speed": 9.3,
+      "wind_dir": 209
     },
     "Riñihue": {
       "cota": null,
-      "wind_speed": 14.9,
-      "wind_dir": 217
+      "wind_speed": 10.0,
+      "wind_dir": 200
     },
     "Ranco": {
       "cota": null,
-      "wind_speed": 19.2,
-      "wind_dir": 204
+      "wind_speed": 18.0,
+      "wind_dir": 206
     }
   }
 }
